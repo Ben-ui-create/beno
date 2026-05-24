@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #4e34b6;
+}
+
+.formContainer {
+    margin-bottom: 25px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    max-width: 400px;
+    border-radius: 8px;
+    font-family: sans-serif;
+}
+
+.taskCard {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    position: relative;
+    background: #f9f9f9;
+    font-family: sans-serif;
+}
+
+.actionsContainer {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.updateBtn {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.deleteBtn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+
+/*
+
+ */
